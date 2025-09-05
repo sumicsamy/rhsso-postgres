@@ -5,11 +5,11 @@ metadata:
   description: "Postgres DB instance provisioned via RHDH template"
   annotations:
     backstage.io/techdocs-ref: dir:.
-    argocd/app-name: rhsso-postgres-db
+    argocd/app-name: rhsso-postgres
     argocd/app-namespace: openshift-gitops
     argocd/instance: openshift-gitops
   labels:
-    app.kubernetes.io/part-of: rhsso-postgres-db
+    app.kubernetes.io/part-of: rhsso-postgres
     app.kubernetes.io/managed-by: rhdh-scaffolder
 spec:
   type: service
